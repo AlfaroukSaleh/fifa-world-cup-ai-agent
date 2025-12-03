@@ -189,7 +189,9 @@ class WorldCupAgent(Agent):
             instructions=SYSTEM_PROMPT,
             vad=silero.VAD.load(),
             stt=deepgram.STT(),
-            llm=openai.LLM(model="gpt-4o-mini"),
+            #llm=openai.LLM(model="gpt-4o-mini"),
+            #GPT-4o by default
+            llm=openai.LLM(),
             #llm = openai.LLM.with_cerebras(model="llama-3.3-70b"),
             #tts=openai.TTS(),  # Default: OpenAI TTS
              tts=elevenlabs.TTS(),  # Optional: ElevenLabs (uncomment import above)
