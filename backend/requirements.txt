@@ -1,0 +1,32 @@
+# =============================================================================
+# FIFA World Cup AI Voice Agent - Backend Dependencies
+# =============================================================================
+
+# LiveKit - Real-time voice communication (2025 API)
+livekit-api>=1.0.0
+livekit-agents>=1.0.0
+livekit-plugins-deepgram>=1.0.0
+livekit-plugins-silero>=1.0.0
+
+# TTS Options (choose one)
+livekit-plugins-openai>=1.0.0      # OpenAI TTS (default)
+livekit-plugins-cartesia>=1.0.0    # Cartesia TTS (optional)
+livekit-plugins-elevenlabs>=1.0.0  # ElevenLabs TTS (optional - high quality voices)
+
+# LlamaIndex - RAG for PDF querying
+llama-index>=0.11.0
+llama-index-core>=0.11.0
+llama-index-readers-file>=0.2.0
+llama-index-embeddings-openai>=0.2.0
+llama-index-llms-openai>=0.2.0
+
+# PDF Processing
+pypdf>=4.0.0
+
+# Web Server
+fastapi>=0.115.0
+uvicorn>=0.32.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
